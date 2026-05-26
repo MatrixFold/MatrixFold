@@ -1,0 +1,6 @@
+[submodule "tpp-pytorch-extension"]
+	path = tpp-pytorch-extension
+	url = https://github.com/libxsmm/tpp-pytorch-extension
+[submodule "alphafold_master"]
+	path = alphafold_master
+	url = https://github.com/kirimiko/alphafold_master
