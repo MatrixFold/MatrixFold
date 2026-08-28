@@ -52,7 +52,7 @@ export TORCH_STRUCT=1
 #export OMP_NUM_THREADS=288
 export OMP_NUM_THREADS=72
 #export USE_TPP=1
-export AF2_BF16=1
+export AF2_FP16=1
 export USE_BGEMM=1
 if [ "$1" == "T1044_dist4" ]; then
     echo "Detected T1044_dist4, exiting."
